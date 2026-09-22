@@ -39,4 +39,4 @@ cd Driver-Drowsines-Detection-Sysytem>
 pip install -r requirements.txt
 
 # Run the app
-python drowsiness_dashboard_gui.py
+python drowsiness_mediapipe.py
