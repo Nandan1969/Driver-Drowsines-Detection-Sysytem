@@ -33,7 +33,7 @@ This project is a Drowsiness Detection Dashboard that uses computer vision and A
 ```bash
 # Clone the repository
 git clone https://github.com/yourusername/driver-drowsiness-detection.git
-cd driver-drowsiness-detection
+cd Driver-Drowsines-Detection-Sysytem>
 
 # Install dependencies
 pip install -r requirements.txt
